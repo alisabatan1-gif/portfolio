@@ -1,26 +1,22 @@
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ali Sabatan Kano | Backend Developer Portfolio</title>
-
+    <meta name="description" content="Ali Sabatan Kano - Aspiring Backend Developer from Serang, Indonesia. Learning Node.js, Express, PostgreSQL.">
+    <title>Ali Sabatan Kano | Aspiring Backend Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- Header -->
     <header>
-        <h1>Ali Sabatan Kano</h1>
-        <p>Aspiring Backend Developer</p>
-
+        <div class="header-content">
+            <h1>Ali Sabatan Kano</h1>
+            <p>Aspiring Backend Developer</p>
+        </div>
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Me</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -29,99 +25,62 @@
     </header>
 
     <main>
-
-        <!-- Hero Section -->
         <section id="home">
             <h2>Hello, I'm Ali</h2>
-
-            <p>
-                Aspiring Backend Developer passionate about building modern web applications.
-            </p>
-
-            <!-- Ganti # dengan file CV nanti -->
-            <a href="#">
-                Download CV
-            </a>
+            <p>Aspiring Backend Developer from Serang, Indonesia. Currently focusing on JavaScript fundamentals to build scalable APIs with Node.js.</p>
+            <a href="#projects" class="btn-primary">View My Projects</a>
         </section>
 
-        <!-- About -->
         <section id="about">
             <h2>About Me</h2>
-
             <p>
-                Hello, I'm Ali from Indonesia.
-                I am currently learning Backend Development and building projects
-                to become a professional remote software engineer.
+                Halo, saya Ali dari Serang, Banten. Saya sedang belajar menjadi Backend Developer dengan target kerja remote di perusahaan luar negeri.
+                Saat ini saya menyelesaikan fase JavaScript dan membangun portfolio ini step by step. Target 6 bulan ke depan: menguasai Node.js, Express, PostgreSQL, dan Docker.
             </p>
         </section>
 
-        <!-- Skills -->
         <section id="skills">
-            <h2>Skills</h2>
-
+            <h2>Tech Stack (Learning Path)</h2>
             <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Node.js</li>
+                <li><strong>Currently:</strong> HTML, CSS, JavaScript (W3Schools)</li>
+                <li><strong>Next:</strong> Git, GitHub, Node.js, Express.js</li>
+                <li><strong>Goal:</strong> PostgreSQL, Prisma, JWT, TypeScript, Docker</li>
             </ul>
         </section>
 
-        <!-- Projects -->
         <section id="projects">
-
             <h2>Projects</h2>
-
             <div class="project-container">
-
                 <article class="project-card">
-                    <h3>AI Tracker</h3>
-
-                    <p>
-                        A web application project built using HTML, CSS, and JavaScript.
-                    </p>
+                    <h3>Project #1 - Portfolio v1</h3>
+                    <p>Personal portfolio built with semantic HTML & CSS. Responsive and clean code.</p>
+                    <span class="tech">HTML | CSS</span>
                 </article>
-
                 <article class="project-card">
-                    <h3>Mawar Sari Bakery</h3>
-
-                    <p>
-                        A website project for a local bakery business.
-                    </p>
+                    <h3>Project #2 - Coming Soon</h3>
+                    <p>JavaScript Logic: CRUD simulation for Backend (get, add, update, delete).</p>
+                    <span class="tech">JavaScript</span>
                 </article>
-
                 <article class="project-card">
-                    <h3>Portfolio Website</h3>
-
-                    <p>
-                        My personal portfolio website showcasing my learning journey.
-                    </p>
+                    <h3>Project #3 - Coming Soon</h3>
+                    <p>REST API Notes App with Node.js + PostgreSQL + JWT Auth.</p>
+                    <span class="tech">Node.js | PostgreSQL</span>
                 </article>
-
             </div>
-
         </section>
 
-        <!-- Contact -->
         <section id="contact">
-
             <h2>Contact</h2>
-
-            <p>Email : your-email@example.com</p>
-
-            <p>GitHub : github.com/username</p>
-
-            <p>LinkedIn : linkedin.com/in/username</p>
-
+            <p>Email: <a href="mailto:alisabatan@example.com">ali.sabatan1@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/username" target="_blank">github.com/username</a></p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/username" target="_blank">linkedin.com/in/username</a></p>
         </section>
-
     </main>
 
-    <!-- Footer -->
     <footer>
-        <p>&copy; 2026 Ali Sabatan Kano. All Rights Reserved.</p>
+        <p>&copy; <span id="year"></span> Ali Sabatan Kano. Built while learning.</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
-
 </html>
