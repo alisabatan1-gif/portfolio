@@ -1,22 +1,21 @@
 const express = require('express');
+const cors = require('cors');
 const app = express();
 const PORT = 3000;
 
-// Biar bisa baca JSON dari frontend
+app.use(cors());
 app.use(express.json());
 
-// Data tiruan (nanti ganti database)
 let products = [
   { id: 1, name: "Laptop Gaming", price: 15000000 },
-  { id: 2, name: "Mouse", price: 250000 }
+  { id: 2, name: "Mouse", price: 250000 },
+  { id: 3, name: "Kaos Kaki", price: 25000 }
 ];
 
-// GET - Lihat semua produk
 app.get('/products', (req, res) => {
   res.json(products);
 });
 
-// POST - Tambah produk baru
 app.post('/products', (req, res) => {
   const newProduct = {
     id: products.length + 1,
@@ -27,7 +26,6 @@ app.post('/products', (req, res) => {
   res.status(201).json({ message: "Produk ditambahkan!", data: newProduct });
 });
 
-// Jalankan server
 app.listen(PORT, () => {
   console.log(`Server jalan di http://localhost:${PORT}`);
 });
