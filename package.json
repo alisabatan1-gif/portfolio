@@ -1,0 +1,24 @@
+{
+  "name": "belajar-backend",
+  "version": "1.0.0",
+  "description": "Portfolio belajar fundamental backend logic dengan JavaScript murni.",
+  "main": "backend.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alisabatan1-gif/portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alisabatan1-gif/portfolio/issues"
+  },
+  "homepage": "https://github.com/alisabatan1-gif/portfolio#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
